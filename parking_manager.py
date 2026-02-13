@@ -9,6 +9,8 @@ def get_connection():
         database=os.getenv("DB_NAME")
     )
 
+def add_permit():
+    print("Add permit functionality coming soon")
 def menu():
     while True:
         print("MENU")
@@ -18,7 +20,9 @@ def menu():
 
         choice = input("Choose an option: ").strip().lower()
 
-        if choice == "q":
+        if choice == "a":
+            add_permit()
+        elif choice == "q":
             print("Goodbye.")
             break
         else:
